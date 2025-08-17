@@ -1,0 +1,13 @@
+{
+  "name": "timeline-app",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc"
+  },
+  "description": "Header with logo and theme toggle  \r Empty navigation for filters  \r Timeline section for event markers  \r Empty modal container for popups  \r Semantic HTML layout using header, main, nav, section, and div",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
